@@ -1,0 +1,77 @@
+* {
+  box-sizing: border-box;
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  background: url('background.jpg') no-repeat center center fixed;
+  background-size: cover;
+  font-family: Arial, sans-serif;
+  color: #00ffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* Контейнер с контентом */
+.container {
+  background-color: rgba(0, 0, 0, 0.6); /* полупрозрачный чёрный фон под текстом */
+  padding: 40px;
+  border-radius: 20px;
+  max-width: 90%;
+  width: 600px;
+}
+
+h1 {
+  font-size: 3.5em;
+  text-shadow:
+    0 0 5px #00ffff,
+    0 0 10px #00ffff,
+    0 0 20px #00ffff;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 1.4em;
+  margin-bottom: 30px;
+  text-shadow: 0 0 5px #00ffff;
+}
+
+.contact-button {
+  background-color: #00ffff;
+  color: #000;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 15px 40px;
+  border-radius: 40px;
+  box-shadow:
+    0 0 10px #00ffff,
+    0 0 20px #00ffff;
+  transition: background-color 0.3s, color 0.3s;
+  font-size: 1.2em;
+}
+
+.contact-button:hover {
+  background-color: #0ff;
+  color: #000;
+}
+
+/* Адаптация для телефона */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 2.2em;
+  }
+
+  p {
+    font-size: 1em;
+  }
+
+  .contact-button {
+    padding: 12px 30px;
+    font-size: 1em;
+  }
+}
